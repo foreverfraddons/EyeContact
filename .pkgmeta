@@ -1,0 +1,9 @@
+package-as: EyeContact
+
+move-folders:
+  EyeContact/EyeContact: EyeContact
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github

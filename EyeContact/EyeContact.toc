@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: |cffe0a87fEye Contact|r
+## Notes: You, your target, its target, your focus, your pet and bosses. Three looks, cast bars, buffs, and an eye that opens when they look at you.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: EyeContactDB
+## IconTexture: Interface\AddOns\EyeContact\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Kit\Auras.lua
+Frames.lua
+Main.lua
