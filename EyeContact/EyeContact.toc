@@ -2,7 +2,7 @@
 ## Title: |cffe0a87fEye Contact|r
 ## Notes: You, your target, its target, your focus, your pet and bosses. Combo points, swings, totems, ammo and shards close to your character. Three looks, cast bars, buffs, and an eye that opens when they look at you.
 ## Author: Fatedfr
-## Version: 0.3.0
+## Version: 0.4.0
 ## SavedVariables: EyeContactDB
 ## IconTexture: Interface\AddOns\EyeContact\Media\icon
 ## OptionalDeps: CommandCenter
